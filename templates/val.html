@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- Website - www.codingnepalweb.com -->
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>ValidationForm</title>
+    <link rel="stylesheet" href="static/style1.css" />
+  </head>
+  <body>
+    <div class="center">
+      <h1>ValidationForm</h1>
+                    <form action="{{ url_for('predict_lo') }}" method="POST">
+                      <h3 style="color: rgb(12, 12, 12);">Write the OTP here!</h3>
+                      <div class="txt_field">
+                        <input type="text" name="message" required="required">
+                      </div>
+                      <br /><br />
+                      <input type="submit" value="Submit" />
+                    </form>
+                    
+                  </div>
+                </body>
+              </html>
+              
